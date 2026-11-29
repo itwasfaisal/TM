@@ -1,14 +1,10 @@
 ---
-title: Library
+title: Archive
 ---
 
-# Library
+# Archive
 
-Choose a category.
-
-- [Book Of Falana](BookOfFalana/)
-- [Fragments](Fragments/)
-- [Archive](Archive/)
+Archive will appear here.
 
 <button type="button" onclick="window.history.back()">Back</button>
-<a href="../"><button type="button">Home</button></a>
+<a href="../../"><button type="button">Home</button></a>

@@ -2,7 +2,7 @@
 title: Home
 ---
 
-# Trove Of Mysteries
+# Trove Of Mystic
 
 A short introductory paragraph will go here.
 

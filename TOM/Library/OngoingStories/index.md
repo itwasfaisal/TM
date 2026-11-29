@@ -1,10 +1,10 @@
 ---
-title: Ongoing Stories
+title: Book Of Falana
 ---
 
-# Ongoing Stories
+# Book Of Falana
 
-Stories currently in progress will appear here.
+Chapters will appear here.
 
 <button type="button" onclick="window.history.back()">Back</button>
 <a href="../../"><button type="button">Home</button></a>

@@ -6,7 +6,7 @@ title: Library
 
 Choose a category.
 
-- [Completed Stories](CompletedStories/)
+- [Book Of Falana](BookOfFalana/)
 - [Ongoing Stories](OngoingStories/)
 - [Upcoming Stories](UpcomingStories/)
 - [Fragments](Fragments/)

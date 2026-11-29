@@ -1,8 +1,8 @@
 ---
-title: Book of Falana
+title: Book Of Falana
 ---
 
-# Book of Falana
+# Book Of Falana
 
 Chapters will be collected here.
 

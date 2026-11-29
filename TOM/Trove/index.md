@@ -4,7 +4,9 @@ title: Trove
 
 # Trove
 
-A collection of resources and other discoveries. More will be added soon.
+A collection of artifacts, relics and strange objects worth keeping or gifting to someone who appreciates authenticity.
+
+(Will be added soon.)
 
 - [Coming Soon](ComingSoon/)
 

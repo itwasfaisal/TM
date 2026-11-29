@@ -1,10 +1,10 @@
 ---
-title: Completed Stories
+title: Book of Falana
 ---
 
-# Completed Stories
+# Book of Falana
 
-Completed stories will be collected here.
+Chapters will be collected here.
 
 <button type="button" onclick="window.history.back()">Back</button>
 <a href="../../"><button type="button">Home</button></a>

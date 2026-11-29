@@ -8,5 +8,4 @@ A short introductory paragraph will go here.
 
 <button type="button" onclick="location.href='Library/'">Library</button>
 <button type="button" onclick="location.href='About/'">About</button>
-<button type="button" onclick="location.href='Archive/'">Archive</button>
 <button type="button" onclick="location.href='Trove/'">Trove</button>

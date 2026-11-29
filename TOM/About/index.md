@@ -4,9 +4,8 @@ title: About
 
 # About
 
-Explore the author, the project, and ways to offer support.
+Explore the project, and ways to offer support.
 
-- [Author](Author/)
 - [Project](Project/)
 - [Support](Support/)
 
